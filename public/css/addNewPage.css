@@ -1,0 +1,217 @@
+*{
+    /* zmienne */
+    --body_background_color: #00882244;
+
+    --link_border_color: #000077;
+
+    --link_border_color_newPage: #007700;
+    --link_background_color_newPage: #007700AA;
+    --link_background_color_newPage_hover: #007700CC;
+    
+    --link_border_color_resetData: #770000;
+    --link_background_color_resetData: #770000AA;
+    --link_background_color_resetData_hover: #770000CC;
+
+    --title_background_color: #999999;
+
+    --div_background_color_hover: #DFDFDF;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: var(--body_background_color);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to right bottom, #00ce5677, #0056ce77);
+    padding: 17px;
+    color: var(--link_border_color);
+}
+
+main{
+    display: flex;
+}
+
+#pagePanel, #pageAppearance{
+    height: 800px;
+}
+
+#pagePanel{
+    width: 30vw;
+}
+
+#pageAppearance{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70vw;
+}
+
+#pageBox{
+    width: 80%;
+    height: 500px;
+}
+
+#pageTitle{
+    background-color: var(--title_background_color);
+    color: white;
+    width: max-content;
+    padding: 4px 15px 4px 15px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+#pageBody{
+    width: 100%;
+    height: 94.8%;
+    background-color: white;
+    padding: 0 20px;
+    overflow-y: auto;
+}
+
+form{
+    margin: 15px;
+    text-align: center;
+}
+
+label{
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 4px 0;
+}
+
+input{
+    margin: 0 0 20px 0;
+    padding: 3px;
+    border: 2px solid var(--link_border_color);
+}
+
+table{
+    width: min-content;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0 auto 20px auto;
+}
+
+tr{
+    width: min-content;
+}
+
+td{
+    width: 75px;
+    height: 75px;
+    margin: 0 auto;
+}
+
+td > div{
+    width: 75px;
+    height: 75px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition-duration: 0.5s;
+}
+
+td > div:hover{
+    transition-duration: 0.5s;
+    background-color: var(--div_background_color_hover);
+}
+
+textarea{
+    display: block;
+    width: 97%;
+    resize: none;
+}
+
+label[for="content"]{
+    margin: 20px 0 0 0;
+}
+
+nav{
+    margin: 10px 0 0 0;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+#submit, #reset{
+    color: white;
+    padding: 10px 20px;
+    font-size: 20px;
+    border-radius: 10px;
+    margin: 0 10px 0 0;
+    cursor: pointer;
+    transition-duration: 0.5s;
+}
+
+#submit{
+    border: 2px solid var(--link_border_color_newPage);
+    background-color: var(--link_background_color_newPage);
+}
+
+#reset{
+    border: 2px solid var(--link_border_color_resetData);
+    background-color: var(--link_background_color_resetData);
+}
+
+#submit:hover{
+    transition-duration: 0.5s;
+    background-color: var(--link_background_color_newPage_hover);
+}
+
+#reset:hover{
+    transition-duration: 0.5s;
+    background-color: var(--link_background_color_resetData_hover);
+}
+
+#additionalSettings{
+    display: flex;
+    justify-content: center;
+}
+
+@media screen and (max-width: 1410px) {
+    #additionalSettings{
+        display: inherit;
+    }
+
+    #additionalSettings > input{
+        display: block;
+        margin: 10px auto;
+    }
+}
+
+#headerValue, #paragraphValue, #orderedValue, #unorderedValue{
+    margin: 0 10px;
+}
+
+#acceptButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 4px;
+    padding: 3px 6px;
+    cursor: pointer;
+    width: auto;
+    height: max-content;
+    transition-duration: 0.5s;
+}
+
+#acceptButton:hover{
+    transition-duration: 0.5s;
+    background-color: var(--div_background_color_hover);
+}
+
+#pageBody > div{
+    padding: 10px 0 0 0;
+}

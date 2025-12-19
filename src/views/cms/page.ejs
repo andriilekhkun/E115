@@ -1,0 +1,52 @@
+<% if(user) { %>
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dodaj nową stronę</title>
+    <link rel="stylesheet" href="/css/addNewPage.css">
+</head>
+<body>
+    <header>
+        <h1>Stwórz własną stronę!</h1>
+    </header>
+    <main>
+        <section id="pagePanel">
+            <form action="/<%= user.slug %>/addNewPage" method="post">
+                <label for="title">Tytuł strony:</label>
+                <input type="text" id="title" name="title" value="<%= pageTitle %>">
+                <table>
+                    <tr>
+                        <td><div id="header">&lt;h1></div></td>
+                        <td><div id="paragraph">&lt;p></div></td>
+                        <td><div id="breakline">&lt;br></div></td>
+                    </tr>
+                    <tr>
+                        <td><div id="horizontalRule">&lt;hr></div></td>
+                        <td><div id="orderedList">&lt;ol></div></td>
+                        <td><div id="unorderedList">&lt;ul></div></td>
+                    </tr>
+                </table>
+                <div id="additionalSettings"></div>
+                <label for="content">Podgląd HTML strony:</label>
+                <textarea name="content" id="content" rows="30"><%= values.content %></textarea>
+                <nav>
+                    <button type="reset" id="reset">Resetuj</button>
+                    <button type="submit" id="submit">Utwórz</button>
+                </nav>
+            </form>
+        </section>
+        <section id="pageAppearance">
+            <div id="pageBox">
+                <div id="pageTitle"><%= pageTitle || values.title %></div>
+                <div id="pageBody">
+                    <div></div> <!-- NIE USUWAĆ! Odstęp od nagłówka widoku strony internetowej -->
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="/js/pageBuilding.js"></script>
+</body>
+</html>
+<% } %>

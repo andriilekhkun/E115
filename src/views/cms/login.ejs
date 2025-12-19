@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rejestracja</title>
+    <link rel="stylesheet" href="/css/signing.css">
+</head>
+<body>
+    <main>
+        <h1>Zaloguj się</h1>
+        <% if(errors && errors.length > 0) { %>
+            <div id="errorBox">
+                <% errors.forEach(error => { %>
+                    <li><%= error %></li>
+                <% }); %>
+            </div>
+        <% } %>
+        <form action="/login" method="post">
+            <label for="username">Nazwa użytkownika:</label>
+            <input type="text" name="username" id="username" required>
+            <label for="password">Hasło:</label>
+            <input type="password" name="password" id="password" required>
+            <button type="submit">Zaloguj się</button>
+        </form>
+    </main>
+</body>
+</html>

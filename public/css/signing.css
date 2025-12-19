@@ -1,0 +1,75 @@
+*{
+    /* zmienne */
+    --body_background_color: #00882244;
+
+    --link_border_color: #000077;
+    --link_background_color: #000077AA;
+    --link_background_color_hover: #000077CC;
+
+    --box_background_color: #008822AA;
+
+    --signing_border_color: #008822FF;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--body_background_color);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+main{
+    border: 5px solid var(--signing_border_color);
+    padding: 10px 50px 30px 50px;
+    border-radius: 20px;
+    background-image: linear-gradient(to right bottom, #00ce5677, #0056ce77);
+}
+
+form{
+    text-align: center;
+}
+
+label{
+    display: block;
+    margin: 30px 0 0 0;
+    font-style: italic;
+}
+
+input{
+    padding: 5px;
+    margin: 0 auto;
+    border-radius: 4px;
+    border: 2px solid var(--link_border_color);
+    transition-duration: 0.4s;
+    background-color: #00007733;
+    color: white;
+}
+
+input:hover{
+    transition-duration: 0.4s;
+    background-color: #00007777;
+}
+
+button{
+    margin: 20px auto 0 auto;
+    display: block;
+    border: 2px solid var(--link_border_color);
+    background-color: var(--link_background_color);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    transition-duration: 0.4s;
+}
+
+button:hover{
+    transition-duration: 0.4s;
+    background-color: var(--link_background_color_hover);
+}
+
+#errorBox{
+    color: red;
+}

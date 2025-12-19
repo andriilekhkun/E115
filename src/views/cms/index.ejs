@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Strona główna</title>
+        <link rel="stylesheet" href="/css/index.css">
+    </head>
+    <body>
+        <header>
+            <h1>Witaj na "ProPage Creator"</h1>
+            <div>
+                <a href="/login">Zaloguj się</a>
+                <a href="/addUser">Zarejestruj się</a>
+            </div>
+        </header>
+        <main>
+            <section>
+                <article>
+                    <h2>Witaj na naszej stronie!</h2>
+                    <p>Twórz, edytuj oraz dziel się swoimi własnymi pomysłami na stronę internetową! Wykaż swój potencjał razem z nami!</p>
+                </article>
+                <img src="/img/man_is_waving_to_you.png" alt="man is waving to you">
+            </section>
+            <nav>
+                <article id="navigation">
+                    <h2>Nie masz konta?</h2><br>
+                    <p>Zarejestruj już teraz!</p>
+                    <a href="/addUser">Zarejestruj się</a>
+                    <hr>
+                    <h2>Masz już założone konto?</h2><br>
+                    <p>Zacznij budować swoje strony już TERAZ!</p>
+                    <a href="/login">Zaloguj się</a>
+                </article>
+            </nav>
+        </main>
+        <%- include('../partials/footer.ejs') %>
+    </body>
+</html>

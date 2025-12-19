@@ -1,0 +1,53 @@
+<% if (user) { %>
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Witaj,
+            <%= user.username %>!
+        </title>
+        <link rel="stylesheet" href="/css/show.css">
+    </head>
+    <body>
+        <header>
+            <h1>Witaj, 
+                <%= user.username %>!
+            </h1>
+            <a href="/">Wyloguj się</a>
+            <div>
+                <a href="/<%= user.slug %>/addNewPage" id="newPageButton">Nowa strona</a>
+                <a id="editUserLink" href="/<%= user.slug %>/edit">Edytuj dane o sobie</a>
+                <a id="deleteUserLink" href="/<%= user.slug %>/delete">Usuń konto</a>
+        </header>
+        <main>
+            <article>
+                <h1>Twoje strony:</h1>
+            </article>
+            <nav>
+                <div id="filterBox">
+                    <form action="/<%= user.slug %>" method="get">
+                        <select name="sortBy" id="sortBy">
+                            <option value="none" disabled selected>Sortuj po...</option>
+                            <option value="titleAsc">Tytuł (A-Z)</option>
+                            <option value="titleDesc">Tytuł (Z-A)</option>
+                            <option value="createdAtAsc">Data utworzenia (stare-nowe)</option>
+                            <option value="createdAtDesc">Data utworzenia (nowe-stare)</option>
+                        </select>
+                        <button type="submit">Zastosuj</button>
+                    </form>
+                </div>
+                <% if(userPages.length === 0){ %>
+                    <h2>Brak stron do wyświetlenia.</h2>
+                <% } else { %>
+                    <% userPages.forEach(page => { %>
+                        <a href="<%= user.slug %>/<%= page.slug %>/edit"><%= page.title %></a>
+                        <a class="deleteLink" href="<%= user.slug %>/<%= page.slug %>/delete">Usuń</a><br><br>
+                    <% }); %>
+                <% } %>
+            </nav>
+        </main>
+        <%- include('../partials/footer.ejs'); %>
+</body>
+</html>
+<% } %>

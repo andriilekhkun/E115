@@ -1,0 +1,15 @@
+Aby uruchomić bazę danych aplikacji, należy postępować następująco:
+
+1. Wejść do Docker Desktop, następnie wejść do Terminalu i już tam wprowadzić następującą komendę:
++-----------------------------------------------------------+
+| docker run --name mongo_users -p 27017:27017 -d mongo:6.0 |
++-----------------------------------------------------------+
+Utworzy się kontener o nazwie mongo_users na porcie 27017:27017 za obrazem mongo:6.0 .
+
+2. Wejść do MongoDB Compass, utworzyć nowe połączenie, podać następujące dane:
+    - URI: mongodb://localhost:27017 (zazwyczaj jest zapisane automatycznie);
+    - nazwa: users;
+    - kolor: do wyboru (opcjonalnie).
+Następnie nacisnąć "Save and Connect".
+
+3. Do nowo utworzonego połączenia "users" dodać nową bazę danych oraz dokument o nazwach odpowiednio "users" oraz "users".

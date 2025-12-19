@@ -1,0 +1,151 @@
+*{
+    /* zmienne */
+    --body_background_color: #00882244;
+
+    --link_border_color: #000077;
+    --link_background_color: #000077AA;
+    --link_background_color_hover: #000077CC;
+    --link_text_color: #000077;
+
+    --link_border_color_newPage: #007700;
+    --link_background_color_newPage: #007700AA;
+    --link_background_color_newPage_hover: #007700CC;
+
+    --link_border_color_editUserInfo: #777700;
+    --link_background_color_editUserInfo: #777700AA;
+    --link_background_color_editUserInfo_hover: #777700CC;
+
+    --link_border_color_deleteUser: #770000;
+    --link_background_color_deleteUser: #770000AA;
+    --link_background_color_deleteUser_hover: #770000CC;
+
+    --box_background_color: #008822AA;
+
+    --signing_border_color: #008822FF;
+
+    --article_header_text_color: #000077; 
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: var(--body_background_color);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    background-image: linear-gradient(to right bottom, #00ce5677, #0056ce77);
+    height: 15vh;
+    color: var(--link_border_color);
+}
+
+a{
+    border: 2px solid var(--link_border_color);
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    background-color: var(--link_background_color);
+    color: white;
+    transition-duration: 0.4s;
+}
+
+a:hover{
+    transition-duration: 0.4s;
+    background-color: var(--link_background_color_hover);
+    color: white;
+}
+
+main{
+    display: flex;
+}
+
+article, nav{
+    width: 50vw;
+    height: 65vh;
+}
+
+article{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+article > h1{
+    color: var(--article_header_text_color);
+    font-size: 90px;
+}
+
+h2{
+    text-align: center;
+    color: var(--article_header_text_color);
+}
+
+nav{
+    padding: 5vh;
+    overflow-y: auto;
+}
+
+#filterBox{
+    margin: 10px 0 40px 0;
+}
+
+nav > a{
+    padding: 10px;
+    border: 0;
+    border-radius: 5px;
+    font-size: 25px;
+    font-weight: bold;
+    background-color: transparent;
+    color: var(--link_text_color);
+}
+
+#newPageButton{
+    border-color: var(--link_border_color_newPage);
+    background-color: var(--link_background_color_newPage);
+}
+
+#newPageButton:hover{
+    background-color: var(--link_background_color_newPage_hover);
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    font-size: 30px;
+    font-style: bold;
+    background-image: linear-gradient(to right bottom, #00ce5677, #0056ce77);
+    color: var(--link_border_color);
+}
+
+.deleteLink{
+    color: red;
+    font-size: 20px;
+}
+
+.deleteLink:hover{
+    background-color: #EE000033;
+}
+
+#editUserLink{
+    border: 2px solid var(--link_border_color_editUserInfo);
+    background-color: var(--link_background_color_editUserInfo);
+}
+
+#editUserLink:hover{
+    background-color: var(--link_background_color_editUserInfo_hover);
+}
+
+#deleteUserLink{
+    border: 2px solid var(--link_border_color_deleteUser);
+    background-color: var(--link_background_color_deleteUser);
+}
+
+#deleteUserLink:hover{
+    background-color: var(--link_background_color_deleteUser_hover);
+}

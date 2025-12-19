@@ -1,0 +1,37 @@
+<% if(user) { %>
+<!DOCTYPE html>
+    <html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Edycja danych</title>
+        <link rel="stylesheet" href="/css/editUser.css">
+    </head>
+    <body>
+        <header>
+            <h1>Edycja danych użytkownika 
+                <%= user.username %>
+            </h1>
+        </header>
+        <main>
+            <form action="/<%= user.slug %>/edit" method="post">
+                <h1>Zmiana danych</h1>
+                <% if(errors && errors.length > 0) { %>
+                    <div>
+                        <% errors.forEach(error => { %>
+                            <li><%= error %></li>
+                        <% }) %>
+                    </div>
+                <% } %>
+                <label for="username">Nowa nazwa użytkownika:</label>
+                <input type="text" name="username" value="<%= user.username %>">
+                <label for="newPassword">Nowe hasło:</label>
+                <input type="password" name="newPassword">
+                <label for="repeatNewPassword">Powtórz hasło:</label>
+                <input type="password" name="repeatNewPassword">
+                <button type="submit">Zmień dane</button>
+            </form>
+        </main>
+    </body>
+</html>
+<% } %>

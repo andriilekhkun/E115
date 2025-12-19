@@ -1,0 +1,108 @@
+*{
+    /* zmienne */
+    --body_background_color: #00882244;
+
+    --link_border_color: #000077;
+    --link_background_color: #000077AA;
+    --link_background_color_hover: #000077CC;
+    --link_text_color: #000077;
+
+    --link_border_color_newPage: #007700;
+    --link_background_color_newPage: #007700AA;
+    --link_background_color_newPage_hover: #007700CC;
+
+    --box_background_color: #008822AA;
+
+    --signing_border_color: #00882255;
+
+    --article_header_text_color: #000077; 
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: var(--body_background_color);
+}
+
+header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-image: linear-gradient(to right bottom, #00ce5677, #0056ce77);
+    height: 15vh;
+    color: var(--link_border_color);
+}
+
+main{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 40px 0;
+}
+
+form{
+    width: 450px;
+    padding: 0 0 25px 0;
+    text-align: center;
+    border: 5px solid var(--signing_border_color);
+    background-image: linear-gradient(to right bottom, #00ce5677, #0056ce77);;
+    border-radius: 15px;
+}
+
+label{
+    display: block;
+    margin: 30px 0 0 0;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 24px;
+    background-color: transparent;
+}
+
+input{
+    padding: 5px;
+    margin: 0 auto;
+    border-radius: 4px;
+    border: 2px solid var(--link_border_color);
+    transition-duration: 0.4s;
+    background-color: #00007733;
+    color: white;
+}
+
+input:hover{
+    transition-duration: 0.4s;
+    background-color: #00007777;
+}
+
+input:disabled{
+    border-color: gray;
+    background-color: #AAAAAAAA;
+}
+
+form > h1{
+    color: var(--article_header_text_color);
+    margin: 20px 0 5px 0;
+}
+
+button{
+    margin: 20px auto 0 auto;
+    display: block;
+    border: 2px solid var(--link_border_color);
+    background-color: var(--link_background_color);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    transition-duration: 0.4s;
+}
+
+button:hover{
+    transition-duration: 0.4s;
+    background-color: var(--link_background_color_hover);
+}
+
+li{
+    list-style-type: none;
+    color: red;
+    font-size: 17px;
+    font-weight: bold;
+}

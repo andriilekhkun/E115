@@ -1,0 +1,47 @@
+*{
+    /* zmienne */
+    --body_background_color: #00882244;
+
+    --link_border_color: #000077;
+
+    --link_border_color_newPage: #007700;
+    --link_background_color_newPage: #007700AA;
+    --link_background_color_newPage_hover: #007700CC;
+    
+    --link_border_color_resetData: #770000;
+    --link_background_color_resetData: #770000AA;
+    --link_background_color_resetData_hover: #770000CC;
+
+    --title_background_color: #999999;
+
+    --div_background_color_hover: #DFDFDF;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: var(--body_background_color);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a{
+    border: 2px solid var(--link_border_color);
+    padding: 10px;
+    border-radius: 15px;
+    text-decoration: none;
+    background-color: var(--link_background_color);
+    color: white;
+    transition-duration: 0.4s;
+}
+
+a:hover{
+    transition-duration: 0.4s;
+    background-color: var(--link_background_color_hover);
+    color: white;
+}

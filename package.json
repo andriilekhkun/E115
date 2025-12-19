@@ -1,0 +1,17 @@
+{
+  "name": "Aplikacja webowa CRUD (Node.js, Express, MongoDB)",
+  "version": "1.0.0",
+  "description": "Aplikacja umożliwiająca tworzenie, edytowanie oraz usuwanie użytkowników, a w tym dla każdego użytkownika - tworzenie, edytowanie, usuwanie własnych stron internetowych.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "Andrii Lekhkun",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0"
+  }
+}
